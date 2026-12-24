@@ -1,4 +1,4 @@
-# Decision-Theory-Lab-2
+# Decision-Theory-Labs
 Ignore it unless you're studying Decision Theory at Astana IT University 
 Check LabFolder
 It's pretty self explanatory
